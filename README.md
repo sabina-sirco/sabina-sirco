@@ -12,6 +12,9 @@ A browser tool that puts Google Ads and Meta reports next to a shop's real order
 **[Test order tracking check](https://github.com/sabina-sirco/test-order-check)** · [live page](https://sabina-sirco.github.io/test-order-check/)
 A one-click check for marketing teams: after a test order, it shows whether GA4 and the Meta Pixel recorded the purchase correctly, with the right value, currency and order number. No developer or code needed.
 
+**[UTM link builder](https://github.com/sabina-sirco/utm-link-builder)** · [live page](https://sabina-sirco.github.io/utm-link-builder/)
+Builds campaign links with one naming rule for the whole team, so sales in GA4 and in the web shop can be traced to the right channel. Source and medium are preset for Google Ads, Meta, LinkedIn and newsletters, and saved links can be copied into a spreadsheet.
+
 ## What I work with
 
 - **Paid media:** Google Ads, Meta Ads Manager, LinkedIn ads
