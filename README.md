@@ -9,8 +9,8 @@ I have more than 10 years of experience in marketing and communications, includi
 **[Ad results vs real sales](https://github.com/sabina-sirco/ad-results-vs-sales)** · [live page](https://sabina-sirco.github.io/ad-results-vs-sales/)
 A browser tool that puts Google Ads and Meta reports next to a shop's real orders and shows how much each platform over-reports, real ROAS and cost per new customer. Built with plain HTML and JavaScript, with sample data from a fictional shop.
 
-**[Purchase tracking checker](https://github.com/sabina-sirco/purchase-tracking-checker)** · [live page](https://sabina-sirco.github.io/purchase-tracking-checker/)
-Checks GA4 and Meta Pixel purchase event code for common mistakes, such as a missing order ID, prices sent as text or a wrong currency code, and shows a corrected version.
+**[Test order tracking check](https://github.com/sabina-sirco/test-order-check)** · [live page](https://sabina-sirco.github.io/test-order-check/)
+A one-click check for marketing teams: after a test order, it shows whether GA4 and the Meta Pixel recorded the purchase correctly, with the right value, currency and order number. No developer or code needed.
 
 ## What I work with
 
