@@ -15,6 +15,9 @@ A one-click check for marketing teams: after a test order, it shows whether GA4 
 **[UTM link builder](https://github.com/sabina-sirco/utm-link-builder)** · [live page](https://sabina-sirco.github.io/utm-link-builder/)
 Builds campaign links with one naming rule for the whole team, so sales in GA4 and in the web shop can be traced to the right channel. Source and medium are preset for Google Ads, Meta, LinkedIn and newsletters, and saved links can be copied into a spreadsheet.
 
+**[Reminder email check](https://github.com/sabina-sirco/reminder-email-check)** · [live page](https://sabina-sirco.github.io/reminder-email-check/)
+Shows whether automated reminder emails came before a purchase. It compares the times in Brevo automation flows with purchases in the web shop and mobile app, and separates customers who clicked a reminder from those who came back on their own.
+
 ## What I work with
 
 - **Paid media:** Google Ads, Meta Ads Manager, LinkedIn ads
